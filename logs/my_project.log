@@ -1,0 +1,80 @@
+[2025-11-24] [INFO ] [UserServiceImpl.createUsersTable:22] - Service: createUsersTable called
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.createUsersTable:34] - Creating new users table
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.createUsersTable:35] - SQL: CREATE TABLE IF NOT EXISTS users (id SERIAL PRIMARY KEY, name VARCHAR(40) NOT NULL, lastName VARCHAR(50) NOT NULL, age SMALLINT)
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.createUsersTable:40] - Connection established
+[2025-11-24] [INFO ] [UserDaoJDBCImpl.createUsersTable:44] - New users table created or already exists
+[2025-11-24] [INFO ] [UserServiceImpl.saveUser:34] - Service: saveUser called for user Ekaterina Ivanova, age 23
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:74] - Saving user Ekaterina Ivanova (age 23)
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:75] - SQL: INSERT INTO users (name, lastName, age) VALUES (?, ?, ?)
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:80] - Connection established
+[2025-11-24] [INFO ] [UserDaoJDBCImpl.saveUser:88] - User Ekaterina Ivanova (age 23) saved
+[2025-11-24] [INFO ] [UserServiceImpl.saveUser:34] - Service: saveUser called for user Ivan Vasilyev, age 45
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:74] - Saving user Ivan Vasilyev (age 45)
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:75] - SQL: INSERT INTO users (name, lastName, age) VALUES (?, ?, ?)
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:80] - Connection established
+[2025-11-24] [INFO ] [UserDaoJDBCImpl.saveUser:88] - User Ivan Vasilyev (age 45) saved
+[2025-11-24] [INFO ] [UserServiceImpl.saveUser:34] - Service: saveUser called for user Marya Petrova, age 56
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:74] - Saving user Marya Petrova (age 56)
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:75] - SQL: INSERT INTO users (name, lastName, age) VALUES (?, ?, ?)
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:80] - Connection established
+[2025-11-24] [INFO ] [UserDaoJDBCImpl.saveUser:88] - User Marya Petrova (age 56) saved
+[2025-11-24] [INFO ] [UserServiceImpl.saveUser:34] - Service: saveUser called for user Ruslan Popov, age 34
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:74] - Saving user Ruslan Popov (age 34)
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:75] - SQL: INSERT INTO users (name, lastName, age) VALUES (?, ?, ?)
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:80] - Connection established
+[2025-11-24] [INFO ] [UserDaoJDBCImpl.saveUser:88] - User Ruslan Popov (age 34) saved
+[2025-11-24] [INFO ] [UserServiceImpl.getAllUsers:46] - Service: getAllUsers called
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.getAllUsers:123] - Getting all users
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.getAllUsers:124] - SQL: SELECT id, name, lastName, age FROM users
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.getAllUsers:130] - Connection established
+[2025-11-24] [INFO ] [UserDaoJDBCImpl.getAllUsers:143] - Selected 4 users
+[2025-11-24] [INFO ] [UserServiceImpl.cleanUsersTable:52] - Service: cleanUsersTable called
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.cleanUsersTable:153] - Cleaning users table
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.cleanUsersTable:154] - SQL: TRUNCATE TABLE users RESTART IDENTITY
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.cleanUsersTable:159] - Connection established
+[2025-11-24] [INFO ] [UserDaoJDBCImpl.cleanUsersTable:163] - Users table truncated
+[2025-11-24] [INFO ] [UserServiceImpl.dropUsersTable:28] - Service: dropUsersTable called
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.dropUsersTable:54] - Dropping users table
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.dropUsersTable:55] - SQL: DROP TABLE IF EXISTS users
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.dropUsersTable:60] - Connection established
+[2025-11-24] [INFO ] [UserDaoJDBCImpl.dropUsersTable:64] - Users table dropped or didn't exist
+[2025-11-24] [INFO ] [UserServiceImpl.createUsersTable:22] - Service: createUsersTable called
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.createUsersTable:34] - Creating new users table
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.createUsersTable:35] - SQL: CREATE TABLE IF NOT EXISTS users (id SERIAL PRIMARY KEY, name VARCHAR(40) NOT NULL, lastName VARCHAR(50) NOT NULL, age SMALLINT)
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.createUsersTable:40] - Connection established
+[2025-11-24] [INFO ] [UserDaoJDBCImpl.createUsersTable:44] - New users table created or already exists
+[2025-11-24] [INFO ] [UserServiceImpl.saveUser:34] - Service: saveUser called for user Ekaterina Ivanova, age 23
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:74] - Saving user Ekaterina Ivanova (age 23)
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:75] - SQL: INSERT INTO users (name, lastName, age) VALUES (?, ?, ?)
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:80] - Connection established
+[2025-11-24] [INFO ] [UserDaoJDBCImpl.saveUser:88] - User Ekaterina Ivanova (age 23) saved
+[2025-11-24] [INFO ] [UserServiceImpl.saveUser:34] - Service: saveUser called for user Ivan Vasilyev, age 45
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:74] - Saving user Ivan Vasilyev (age 45)
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:75] - SQL: INSERT INTO users (name, lastName, age) VALUES (?, ?, ?)
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:80] - Connection established
+[2025-11-24] [INFO ] [UserDaoJDBCImpl.saveUser:88] - User Ivan Vasilyev (age 45) saved
+[2025-11-24] [INFO ] [UserServiceImpl.saveUser:34] - Service: saveUser called for user Marya Petrova, age 56
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:74] - Saving user Marya Petrova (age 56)
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:75] - SQL: INSERT INTO users (name, lastName, age) VALUES (?, ?, ?)
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:80] - Connection established
+[2025-11-24] [INFO ] [UserDaoJDBCImpl.saveUser:88] - User Marya Petrova (age 56) saved
+[2025-11-24] [INFO ] [UserServiceImpl.saveUser:34] - Service: saveUser called for user Ruslan Popov, age 34
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:74] - Saving user Ruslan Popov (age 34)
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:75] - SQL: INSERT INTO users (name, lastName, age) VALUES (?, ?, ?)
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.saveUser:80] - Connection established
+[2025-11-24] [INFO ] [UserDaoJDBCImpl.saveUser:88] - User Ruslan Popov (age 34) saved
+[2025-11-24] [INFO ] [UserServiceImpl.getAllUsers:46] - Service: getAllUsers called
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.getAllUsers:123] - Getting all users
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.getAllUsers:124] - SQL: SELECT id, name, lastName, age FROM users
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.getAllUsers:130] - Connection established
+[2025-11-24] [INFO ] [UserDaoJDBCImpl.getAllUsers:143] - Selected 4 users
+[2025-11-24] [INFO ] [UserServiceImpl.cleanUsersTable:52] - Service: cleanUsersTable called
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.cleanUsersTable:153] - Cleaning users table
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.cleanUsersTable:154] - SQL: TRUNCATE TABLE users RESTART IDENTITY
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.cleanUsersTable:159] - Connection established
+[2025-11-24] [INFO ] [UserDaoJDBCImpl.cleanUsersTable:163] - Users table truncated
+[2025-11-24] [INFO ] [UserServiceImpl.dropUsersTable:28] - Service: dropUsersTable called
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.dropUsersTable:54] - Dropping users table
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.dropUsersTable:55] - SQL: DROP TABLE IF EXISTS users
+[2025-11-24] [DEBUG] [UserDaoJDBCImpl.dropUsersTable:60] - Connection established
+[2025-11-24] [INFO ] [UserDaoJDBCImpl.dropUsersTable:64] - Users table dropped or didn't exist

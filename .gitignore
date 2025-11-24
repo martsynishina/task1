@@ -1,0 +1,9 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Maven
+target/
+
+# local config
+src/main/resources/application.properties
